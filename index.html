@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SweepDrive — Fast, 100% Offline Windows 10 &amp; 11 Storage Map &amp; Cleaner | Solren Dynamics</title>
+  <meta name="description" content="Find 50+ GB of hidden bloat and map entire drives in seconds. 21 MB native Windows 10 & 11 app, 100% offline, zero telemetry, 32 languages, pay once." />
+  <style>
+    :root { --bg:#080c14; --surface:#0f1624; --card:#141d2e; --border:rgba(148,163,184,0.18); --text:#edf2fa; --muted:#94a3b8; --emerald:#10b981; --cyan:#38bdf8; --purple:#a855f7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:"Segoe UI",system-ui,-apple-system,sans-serif; background: radial-gradient(circle at 50% -10%, rgba(16,185,129,0.16), transparent 45%), var(--bg); color:var(--text); line-height:1.6; }
+    a { color:var(--cyan); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { max-width:1120px; margin:0 auto; padding:0 22px; }
+    header { display:flex; align-items:center; justify-content:space-between; padding:18px 0; border-bottom:1px solid var(--border); gap:12px; flex-wrap:wrap; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:18px; color:var(--text); }
+    .brand small { color:var(--muted); font-weight:500; font-size:12.5px; }
+    nav { display:flex; gap:18px; align-items:center; font-size:14px; }
+    .hero { text-align:center; padding:64px 0 42px; }
+    .pills { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-bottom:18px; }
+    .pill { font-size:12.5px; font-weight:600; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.14); color:#34d399; border:1px solid rgba(16,185,129,0.35); }
+    .pill.c { background:rgba(56,189,248,0.14); color:#38bdf8; border-color:rgba(56,189,248,0.35); }
+    h1 { font-size:clamp(32px, 5vw, 52px); line-height:1.12; margin:0 0 14px; letter-spacing:-0.02em; }
+    .lead { max-width:700px; margin:0 auto 28px; color:var(--muted); font-size:17px; }
+    .cta-row { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:12px 24px; border-radius:10px; font-weight:700; font-size:15px; transition:0.15s ease; }
+    .btn-primary { background:var(--emerald); color:#042016; }
+    .btn-primary:hover { filter:brightness(1.08); text-decoration:none; }
+    .btn-ghost { background:var(--card); color:var(--text); border:1px solid var(--border); }
+    .btn-ghost:hover { border-color:var(--cyan); text-decoration:none; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit, minmax(460px, 1fr)); gap:20px; padding:26px 0 56px; }
+    @media (max-width:540px){ .gallery { grid-template-columns:1fr; } }
+    .shot { background:var(--card); border:1px solid var(--border); border-radius:14px; overflow:hidden; }
+    .shot img { width:100%; display:block; }
+    section.block { padding:46px 0; border-top:1px solid var(--border); }
+    h2 { font-size:28px; text-align:center; margin:0 0 10px; }
+    .sec-sub { text-align:center; color:var(--muted); margin:0 0 32px; font-size:15px; }
+    .grid3 { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; }
+    .card h3 { margin:0 0 8px; font-size:16.5px; color:var(--cyan); }
+    .card p { margin:0; color:#cbd5e1; font-size:14px; }
+    .pricing { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:20px; max-width:860px; margin:0 auto; }
+    .price-card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:28px; }
+    .price-card.pro { border-color:rgba(16,185,129,0.5); box-shadow:0 0 32px rgba(16,185,129,0.12); }
+    .price { font-size:38px; font-weight:800; margin:8px 0 4px; }
+    .price span { font-size:15px; font-weight:500; color:var(--muted); }
+    .price-card ul { padding-left:18px; margin:16px 0 0; color:#cbd5e1; font-size:14px; }
+    .price-card li { margin-bottom:7px; }
+    .policy-box { max-width:860px; margin:24px auto 0; background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 22px; font-size:13.5px; color:var(--muted); }
+    footer { border-top:1px solid var(--border); padding:28px 0 40px; margin-top:40px; color:var(--muted); font-size:13.5px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">SweepDrive <small>by Solren Dynamics</small></div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#pricing">Free vs. Pro</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:SolrenDynamics@gmail.com">Support</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="pills">
+        <span class="pill">100% Offline &bull; Zero Telemetry</span>
+        <span class="pill c">21 MB Native Windows 10 &amp; 11</span>
+        <span class="pill c">32 Languages</span>
+      </div>
+      <h1>Find 50+ GB of Hidden Bloat.<br/>Map Whole Drives in Seconds.</h1>
+      <p class="lead">SweepDrive is a lightweight, deterministic Windows storage analyzer and cache cleaner built by Solren Dynamics. No AI guesswork, no registry hacks, no background daemons, and no subscriptions.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">Get SweepDrive Pro — $10 Launch Special</a>
+        <a class="btn btn-ghost" href="#features">Explore Features</a>
+      </div>
+    </section>
+
+    <div class="gallery">
+      <div class="shot"><img src="01_hero_bloat.png" alt="SweepDrive Bloat Cleaner finding 50+ GB of hidden caches" /></div>
+      <div class="shot"><img src="02_storage_ring.png" alt="SweepDrive Drive Map with Storage Ring and In-App Drive Browser" /></div>
+      <div class="shot"><img src="03_trust_safety.png" alt="SweepDrive Dry-Run Preview with Recycle Bin safety and open-app lock warnings" /></div>
+      <div class="shot"><img src="04_global_tools.png" alt="SweepDrive 100% offline zero telemetry Free and Pro overview" /></div>
+    </div>
+
+    <section class="block" id="features">
+      <h2>Built for Speed, Clarity &amp; Safety</h2>
+      <p class="sec-sub">Everything runs locally on your PC and exits completely when you close the window.</p>
+      <div class="grid3">
+        <div class="card"><h3>2-Click Safe Bloat Cleanup</h3><p>Detects GPU shader caches (NVIDIA, AMD, Intel), local AI models, browser/chat caches, creative caches, and unlisted AppData caches automatically.</p></div>
+        <div class="card"><h3>10&times; Faster Drive Map &amp; Browser</h3><p>Map entire internal NVMe/SATA drives and external USB SSDs in seconds with a seamless Storage Ring, Nested Treemap, &lt;5ms search, and in-app root browser.</p></div>
+        <div class="card"><h3>Deterministic Safety Guards</h3><p>Dry-Run Preview before deleting, Recycle Bin default, open-app lock alerts, NTFS junction/symlink protection, and locked OS &amp; game sub-files.</p></div>
+        <div class="card"><h3>Exact SHA-256 Duplicate Finder</h3><p>3-stage Size &rarr; 64 KB &rarr; Full SHA-256 verification with zero false positives, keeping your oldest original and protecting My Games / Mods by default.</p></div>
+        <div class="card"><h3>Apps Audit &amp; Startup Control</h3><p>Audit Steam, Store, MSI, and Vendor apps with safe AppData leftover detection, plus 100% reversible user startup app control.</p></div>
+        <div class="card"><h3>32 Native Languages</h3><p>Full native interface across 32 languages including English, German, Spanish, French, Japanese, Chinese, Korean, Polish, Portuguese, Russian, Arabic, and more.</p></div>
+      </div>
+    </section>
+
+    <section class="block" id="pricing">
+      <h2>Simple, Transparent Pricing</h2>
+      <p class="sec-sub">Try everything free. Upgrade once if you need unlimited cleaning and Pro tools.</p>
+      <div class="pricing">
+        <div class="price-card">
+          <h3>SweepDrive Free</h3>
+          <div class="price">$0 <span>free forever</span></div>
+          <ul>
+            <li>Full Bloat Cleaner scan &amp; auto-detection</li>
+            <li>Up to <strong>10.0 GB</strong> of free bloat cleaning</li>
+            <li>Multi-drive &amp; USB SSD Drive Map (Ring, Treemap, Drive Browser)</li>
+            <li>Instant &lt;5ms file search &amp; 100+ file descriptions</li>
+            <li>Apps Size Audit, Uninstaller &amp; free preview scans everywhere</li>
+            <li>Startup Audit, Dry-Run Preview &amp; Cleanup History</li>
+          </ul>
+        </div>
+        <div class="price-card pro">
+          <h3>SweepDrive Pro — Lifetime</h3>
+          <div class="price" style="color:var(--emerald);">$10 <span>Launch Special (regular $15) &bull; one-time</span></div>
+          <ul>
+            <li><strong>Unlimited multi-GB cleaning</strong> (GPU shaders, AI models, video caches)</li>
+            <li><strong>Exact SHA-256 Duplicate Cleanup</strong></li>
+            <li><strong>AppData Leftovers Cleanup</strong></li>
+            <li><strong>1-Click Reversible Startup App Control</strong></li>
+            <li><strong>Custom Date Range Filter</strong> &amp; <strong>HTML/CSV Report Export</strong></li>
+            <li>Pay once, own forever — up to 3 Windows PCs, zero subscription</li>
+          </ul>
+        </div>
+      </div>
+      <div class="policy-box">
+        <strong>Refund &amp; Licensing Policy:</strong> SweepDrive Pro is a one-time lifetime license delivered instantly via Lemon Squeezy (Merchant of Record) with up to 3 PC activations. If SweepDrive doesn't work as expected on your Windows 10/11 PC, email <a href="mailto:SolrenDynamics@gmail.com">SolrenDynamics@gmail.com</a> within <strong>14 days</strong> of purchase for a full, no-hassle refund.
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Solren Dynamics &bull; SweepDrive for Windows 10 &amp; 11</span>
+      <span><a href="privacy.html">Privacy Policy</a> &bull; Support: <a href="mailto:SolrenDynamics@gmail.com">SolrenDynamics@gmail.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
